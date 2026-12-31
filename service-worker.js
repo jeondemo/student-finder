@@ -1,4 +1,4 @@
-const CACHE_NAME = 'student-finder-v40-local';
+const CACHE_NAME = 'student-finder-v41-admission';
 const STATIC_ASSETS = ['./', './manifest.json', './tailwind.css', './lib-react.js', './lib-react-dom.js', './lib-babel.js'];
 
 self.addEventListener('install', (event) => {
